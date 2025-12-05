@@ -1,0 +1,44 @@
+{
+  "AI_Cisco": {
+    "target_ip": "",
+    "community": "",
+    "oid": "1.3.6.1.4.1.9.9.513.1.3.35.0"
+  },
+  "Everest_API": {},
+  "AI_Aruba_Central": {
+    "Base_URL": "https://api-ap.central.arubanetworks.com",
+    "Client_ID": "",
+    "Client_Secret": "",
+    "Refresh_Token": "",
+    "API_Token": ""
+  },
+  "Wipro_Aruba_Central": {
+    "Base_URL": "https://api-ap.central.arubanetworks.com",
+    "Client_ID": "",
+    "Client_Secret": "",
+    "Refresh_Token": "",
+    "API_Token": ""
+  },
+  "NSE_Aruba_Central": {
+    "Base_URL": "https://api-ap.central.arubanetworks.com",
+    "Client_ID": "",
+    "Client_Secret": "",
+    "Refresh_Token": "",
+    "API_Token": ""
+  },
+  "Mwifi_Airwave": {
+    "Hostname": "",
+    "Username": "",
+    "Password": ""
+  },
+  "Sify_Airwave": {
+    "Hostname": "",
+    "Username": "",
+    "Password": ""
+  },
+  "Meraki": {
+    "API_Key": "",
+    "Org_ID": ""
+  },
+  "Monitoring_Interval_Seconds": 300
+}
