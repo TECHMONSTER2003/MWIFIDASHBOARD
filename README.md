@@ -187,12 +187,7 @@ TARGET_IP=10.0.0.1
 
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create a new feature branch
-3. Commit your changes
-4. Push to your fork
-5. Create a Pull Request
-
+1. Sorry folks, this is a personal Project, However, feel free to use the code available for Airwave, Aruba Central and Meraki to automate your own thing!
 ---
 
 ## 📜 License
